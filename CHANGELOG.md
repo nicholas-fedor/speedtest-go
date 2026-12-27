@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update module github.com/xo/terminfo to v1.4.0 by @renovate[bot] in [#688](https://github.com/nicholas-fedor/speedtest-go/pull/688)
 - Update module github.com/bits-and-blooms/bitset to v1.30.3 by @renovate[bot] in [#686](https://github.com/nicholas-fedor/speedtest-go/pull/686)
 - Update nicholas-fedor/govulncheck-action action to v1.1.4 by @renovate[bot] in [#684](https://github.com/nicholas-fedor/speedtest-go/pull/684)
 - Update module github.com/xo/terminfo to v1.3.2 by @renovate[bot] in [#682](https://github.com/nicholas-fedor/speedtest-go/pull/682)
