@@ -10,6 +10,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update module github.com/charmbracelet/x/ansi to v0.12.4 by @renovate[bot] in [#700](https://github.com/nicholas-fedor/speedtest-go/pull/700)
+- Update peter-evans/create-pull-request action to v8.1.5 by @renovate[bot] in [#699](https://github.com/nicholas-fedor/speedtest-go/pull/699)
 - Update module charm.land/lipgloss/v2 to v2.1.2 by @renovate[bot] in [#697](https://github.com/nicholas-fedor/speedtest-go/pull/697)
 - Update github.com/charmbracelet/ultraviolet digest to f495e02 by @renovate[bot] in [#696](https://github.com/nicholas-fedor/speedtest-go/pull/696)
 - Update module charm.land/bubbletea/v2 to v2.4.2 by @renovate[bot] in [#693](https://github.com/nicholas-fedor/speedtest-go/pull/693)
