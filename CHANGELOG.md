@@ -10,6 +10,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update module charm.land/bubbletea/v2 to v2.5.0 by @renovate[bot] in [#705](https://github.com/nicholas-fedor/speedtest-go/pull/705)
+- Update peter-evans/create-pull-request action to v8.1.6 by @renovate[bot] in [#704](https://github.com/nicholas-fedor/speedtest-go/pull/704)
 - Update module github.com/xo/terminfo to v1.7.0 by @renovate[bot] in [#702](https://github.com/nicholas-fedor/speedtest-go/pull/702)
 - Update module github.com/charmbracelet/x/ansi to v0.12.4 by @renovate[bot] in [#700](https://github.com/nicholas-fedor/speedtest-go/pull/700)
 - Update peter-evans/create-pull-request action to v8.1.5 by @renovate[bot] in [#699](https://github.com/nicholas-fedor/speedtest-go/pull/699)
