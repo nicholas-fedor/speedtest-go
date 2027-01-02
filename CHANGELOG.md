@@ -73,6 +73,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Update module charm.land/bubbletea/v2 to v2.1.2 by @renovate[bot] in [#629](https://github.com/nicholas-fedor/speedtest-go/pull/629)
 - Update step-security/harden-runner action to v2.23.0 by @renovate[bot] in [#627](https://github.com/nicholas-fedor/speedtest-go/pull/627)
 
+### Fixed
+
+- Resolve the gosec and gofumpt findings by @nicholas-fedor in [#710](https://github.com/nicholas-fedor/speedtest-go/pull/710)
+
 ## [2.0.2] - 2026-11-17
 
 ### Chores
