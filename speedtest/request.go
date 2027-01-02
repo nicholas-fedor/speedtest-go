@@ -126,7 +126,8 @@ func downloadRequest(
 	}
 
 	u.Path = path.Dir(u.Path)
-	xdlURL := u.JoinPath(fmt.Sprintf("random%dx%d.jpg", size, size)).String()
+	imageName := fmt.Sprintf("random%dx%d.jpg", size, size)
+	xdlURL := u.JoinPath(url.PathEscape(imageName)).String()
 	request.client.log().Debug(ctx, "downloading", logKeyURL, xdlURL)
 
 	req, err := http.NewRequestWithContext(ctx, http.MethodGet, xdlURL, nil)
