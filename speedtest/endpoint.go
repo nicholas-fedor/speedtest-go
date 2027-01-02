@@ -94,6 +94,7 @@ func (s *Client) endpoint(path string) (*url.URL, error) {
 		return nil, err
 	}
 
+	//nolint:gosec // Every path is one of the constants above, and escaping it would break its slashes.
 	return base.JoinPath(path), nil
 }
 

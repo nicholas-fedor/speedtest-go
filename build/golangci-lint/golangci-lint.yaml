@@ -61,7 +61,10 @@ formatters:
           # or better: just "[]T{x}" if building a new slice
     gofumpt:
       module-path: "github.com/nicholas-fedor/speedtest-go/v2"
-      extra-rules: true
+      extra:
+        group-params: true # Group adjacent parameters that share a type.
+        clothe-returns: true # Spell out the values in naked returns.
+        balance-calls: true # Put a multi-line call's closing parenthesis on its own line.
 
 linters:
   enable:
