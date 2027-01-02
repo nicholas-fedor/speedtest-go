@@ -75,6 +75,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- Fix timing assumptions that fail on windows by @nicholas-fedor in [#712](https://github.com/nicholas-fedor/speedtest-go/pull/712)
 - Resolve the gosec and gofumpt findings by @nicholas-fedor in [#710](https://github.com/nicholas-fedor/speedtest-go/pull/710)
 
 ## [2.0.2] - 2026-11-17
