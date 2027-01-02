@@ -8,6 +8,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Switch to install-cosign-action by @nicholas-fedor in [#714](https://github.com/nicholas-fedor/speedtest-go/pull/714)
+
 ### Chores
 
 - Update github.com/charmbracelet/ultraviolet digest to c6c7003 by @renovate[bot] in [#716](https://github.com/nicholas-fedor/speedtest-go/pull/716)
