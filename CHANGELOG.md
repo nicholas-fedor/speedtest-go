@@ -10,6 +10,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update github.com/charmbracelet/ultraviolet digest to c6c7003 by @renovate[bot] in [#716](https://github.com/nicholas-fedor/speedtest-go/pull/716)
+
+## [2.0.3] - 2027-01-02
+
+### Chores
+
 - Bump the copyright year to 2027 by @nicholas-fedor in [#708](https://github.com/nicholas-fedor/speedtest-go/pull/708)
 - Update module charm.land/bubbletea/v2 to v2.5.0 by @renovate[bot] in [#705](https://github.com/nicholas-fedor/speedtest-go/pull/705)
 - Update peter-evans/create-pull-request action to v8.1.6 by @renovate[bot] in [#704](https://github.com/nicholas-fedor/speedtest-go/pull/704)
@@ -1450,7 +1456,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Compare Releases
 
-- [unreleased](https://github.com/nicholas-fedor/speedtest-go/compare/v2.0.2...HEAD)
+- [unreleased](https://github.com/nicholas-fedor/speedtest-go/compare/v2.0.3...HEAD)
+- [2.0.3](https://github.com/nicholas-fedor/speedtest-go/compare/v2.0.2...v2.0.3)
 - [2.0.2](https://github.com/nicholas-fedor/speedtest-go/compare/v2.0.1...v2.0.2)
 - [2.0.1](https://github.com/nicholas-fedor/speedtest-go/compare/v2.0.0...v2.0.1)
 - [2.0.0](https://github.com/nicholas-fedor/speedtest-go/compare/v1.8.4...v2.0.0)
