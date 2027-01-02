@@ -516,6 +516,11 @@ func TestStandardDeviation(t *testing.T) {
 func TestClient_Ping(t *testing.T) {
 	t.Parallel()
 
+	const (
+		count    = 3
+		interval = 20 * time.Millisecond
+	)
+
 	api := testserver.NewAPI(t)
 	server := &Server{ID: "1001", URL: api.ServerUploadURL("1001"), Latency: 42 * time.Millisecond}
 	before := *server
@@ -525,17 +530,18 @@ func TestClient_Ping(t *testing.T) {
 	stats, err := newTestClient(t).Ping(
 		context.Background(),
 		server,
-		WithPingCount(3),
-		WithPingInterval(0),
+		WithPingCount(count),
+		WithPingInterval(interval),
 		WithLatencyCallback(func(latency time.Duration) { reported = append(reported, latency) }),
 	)
 	require.NoError(t, err)
 
-	require.Len(t, stats.Latencies, 3)
+	require.Len(t, stats.Latencies, count)
 	assert.Equal(t, stats.Latencies, reported)
 	assert.LessOrEqual(t, stats.Min, stats.Latency)
 	assert.LessOrEqual(t, stats.Latency, stats.Max)
-	assert.Positive(t, stats.Duration)
+	// Local round trips can measure as zero on a coarse clock, such as the one on Windows, but the waits cannot.
+	assert.GreaterOrEqual(t, stats.Duration, count*interval, "the duration covers the waits")
 	assert.Equal(t, before, *server, "a ping must not change the server")
 }
 

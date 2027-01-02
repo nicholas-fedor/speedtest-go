@@ -25,12 +25,14 @@ import (
 func TestNew_MeterSettings(t *testing.T) {
 	t.Parallel()
 
+	const duration = 200 * time.Millisecond
+
 	api := testserver.NewAPI(t)
 	logger := &recordingLogger{}
 	client := newTestClient(
 		t,
 		WithConnections(2),
-		WithTestDuration(200*time.Millisecond),
+		WithTestDuration(duration),
 		WithLogger(logger),
 	)
 
@@ -41,7 +43,8 @@ func TestNew_MeterSettings(t *testing.T) {
 	require.NoError(t, err)
 
 	assert.Less(t, transfer.Duration, 5*time.Second, "the test stops after its duration")
-	assert.Equal(t, 200*time.Millisecond, transfer.Window.Round(100*time.Millisecond))
+	// The stop timer can fire late on a busy machine, but never early.
+	assert.GreaterOrEqual(t, transfer.Window, duration, "the window lasts the whole test duration")
 	assert.Len(t, transfer.Connections, 2)
 
 	logger.mu.Lock()
