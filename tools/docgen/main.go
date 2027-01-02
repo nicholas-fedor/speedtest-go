@@ -1,4 +1,4 @@
-// Copyright (c) Nicholas Fedor 2026 <nick@nickfedor.com>
+// Copyright (c) Nicholas Fedor 2027 <nick@nickfedor.com>
 // SPDX-License-Identifier: MIT
 
 //go:generate go run github.com/nicholas-fedor/speedtest-go/v2/tools/docgen -out ../../docs/content/usage/cli-reference
