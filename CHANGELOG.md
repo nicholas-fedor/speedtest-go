@@ -14,6 +14,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update module github.com/clipperhouse/uax29/v2 to v2.7.1 by @renovate[bot] in [#721](https://github.com/nicholas-fedor/speedtest-go/pull/721)
 - Update peter-evans/create-pull-request action to v8.1.7 by @renovate[bot] in [#719](https://github.com/nicholas-fedor/speedtest-go/pull/719)
 - Update github.com/charmbracelet/ultraviolet digest to c6c7003 by @renovate[bot] in [#716](https://github.com/nicholas-fedor/speedtest-go/pull/716)
 
