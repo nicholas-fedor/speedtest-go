@@ -3,7 +3,7 @@
 #   docker compose run --rm speedtest
 services:
   speedtest:
-    image: ${SPEEDTEST_GO_IMAGE:-nickfedor/speedtest-go:latest}
+    image: ${SPEEDTEST_GO_IMAGE:-nickfedor/speedtest-go:latest@sha256:75d99545fe19db8574fff3dfb7ac7087bfd9e42bafeb81d365ef45d956c413a2}
     environment:
       SPEEDTEST_GO_CONFIG: /config.yaml
     volumes:
